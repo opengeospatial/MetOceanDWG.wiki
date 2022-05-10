@@ -38,5 +38,5 @@ _Time Series Area Query_
 * ~~NWS implementation is not sending back “application/json” in response header for Thredds~~ Fixed
 
 ### UKMO Implementation Fixes During Testing
-* No Fixed Required during testing
+* Appears that the UKMO also can't query for a single time using Thredds.
 
