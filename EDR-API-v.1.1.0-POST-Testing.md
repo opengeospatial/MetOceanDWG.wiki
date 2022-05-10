@@ -45,6 +45,77 @@ Postman:
 
 Swagger:
 
+# Comparison of OpenAPI Definitions Regarding POST
+
+## NWS
+
+```json
+"post":{
+   "tags":[
+      "Collection metadata"
+   ],
+   "summary":"List data instances of {collectionId}",
+   "description":"This will provide list of the avalable instances of the collection Use content negotiation to request HTML or JSON.",
+   "operationId":"postCollectionInstances",
+   "requestBody":{
+      "content":{
+         "application/x-www-form-urlencoded":{
+            "schema":{
+               "type":"object",
+               "properties":{
+                  "f":{
+                     "type":"string"
+                  }
+               }
+            }
+         }
+      }
+   },
+   "parameters":[
+      {
+         "$ref":"parameters/collectionId.yaml"
+      }
+   ],
+   "responses":{
+      "200":{
+         "description":"Metadata about the instance of {collectionId} collection shared by this API.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"schemas/instances.yaml"
+               }
+            },
+            "text/html":{
+               "schema":{
+                  "type":"string"
+               }
+            }
+         }
+      },
+      "default":{
+         "description":"An error occured.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"schemas/exception.yaml"
+               }
+            },
+            "text/html":{
+               "schema":{
+                  "type":"string"
+               }
+            }
+         }
+      }
+   }
+}
+},
+```
+
+## UK Met Office
+
+
+
 # Issues Found and Addressed During POST Testing
 
 ### NWS Implementation Issues/Fixes During Testing
