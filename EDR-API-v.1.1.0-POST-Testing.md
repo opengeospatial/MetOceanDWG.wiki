@@ -7,7 +7,7 @@
 * Thredds based GFS collections
 * X-www-form-urlencoded
 
-## Thredds Isobaric Based Collections for GFS
+## Thredds Isobaric Based Collection for GFS 0.25 Degree
 
 ### NWS - gfs_025_time3-isobaric1-lat-lon
 
