@@ -14,23 +14,29 @@
 
 _Time Series Position Query_
 
-
+![NWS-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167660751-4e25d920-b4b0-4e05-9875-a101b8c5bb3f.PNG)
 
 _Time Series Area Query_
 
-
+![NWS-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660748-c0a3ba3e-a3b4-4acb-8a60-5eb154a26027.PNG)
 
 **UK Met Office - gfs-isobaric_data**
 
 
 _Time Series Position Query_
 
-
+![UKMO-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167660749-c6911432-65ca-4b14-a4ac-b4ff0a551364.PNG)
 
 _Time Series Area Query_
 
+![UKMO-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660746-b705099b-54f0-4177-9ae5-423edfff4b0b.PNG)
+
 
 ### NWS Implementation Fixes During Testing
-* Appears to be a coordinate issue with x for the NWS implementation of Thredds Fixed
-* Appears that NWS implementation can’t query for a single time for Thredds
-* NWS implementation is not sending back “application/json” in response header for Thredds
+* ~~Appears to be a coordinate issue with x for the NWS implementation of Thredds~~ Fixed
+* ~~Appears that NWS implementation can’t query for a single time for Thredds~~ Fixed
+* ~~NWS implementation is not sending back “application/json” in response header for Thredds~~ Fixed
+
+### UKMO Implementation Fixes During Testing
+* No Fixed Required during testing
+
