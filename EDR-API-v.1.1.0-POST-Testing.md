@@ -1,47 +1,48 @@
-### POST Testing Between the following implementations:
+# POST Testing Between the following implementations:
 
 * http://data-api-c.mdl.nws.noaa.gov/OGC-EDR-API
 * http://labs.metoffice.gov.uk/edr
 
-### What to test
+# What to test
 * Thredds based GFS collections
 * X-www-form-urlencoded
 
+## Thredds Isobaric Based Collections for GFS
 
-### Isobaric Collection
+### NWS - gfs_025_time3-isobaric1-lat-lon
 
-**NWS - gfs_025_time3-isobaric1-lat-lon**
-
-_Time Series Position Query_
+**Time Series Position Query**
 
 Postman:
 ![NWS-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167660751-4e25d920-b4b0-4e05-9875-a101b8c5bb3f.PNG)
 
 Swagger:
 
-_Time Series Area Query_
+**Time Series Area Query**
 
 Postman:
 ![NWS-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660748-c0a3ba3e-a3b4-4acb-8a60-5eb154a26027.PNG)
 
 Swagger:
 
-**UK Met Office - gfs-isobaric_data**
+### UK Met Office - gfs-isobaric_data
 
 
-_Time Series Position Query_
+**Time Series Position Query**
 
 Postman:
 ![UKMO-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167660749-c6911432-65ca-4b14-a4ac-b4ff0a551364.PNG)
 
 Swagger:
 
-_Time Series Area Query_
+**Time Series Area Query**
 
 Postman:
 ![UKMO-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660746-b705099b-54f0-4177-9ae5-423edfff4b0b.PNG)
 
 Swagger:
+
+# Issues Found and Addressed During POST Testing
 
 ### NWS Implementation Issues/Fixes During Testing
 * ~~Appears to be a coordinate issue with x for the NWS implementation of Thredds~~ Fixed
