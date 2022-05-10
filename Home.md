@@ -1,8 +1,6 @@
 Welcome to the MetOceanDWG wiki!
 
-The MetOcean DWG is collaborating with the following other OGC DWGs
+**Topics**
 
-The MetOcean DWG is collaborating with the following set of other non-OGC standards groups (W3C, WMO, ISO, OASIS/ITU)
-
-    WIS 2 plans (as an example).  We inform WMO, WMO can inform OGC.References to ER, White papers,etc (wiki)
+1. [EDR API Version 1.1 Testing (OGC API May 2022 Sprint)](https://github.com/opengeospatial/MetOceanDWG/wiki/EDR-API-v.1.1.0-POST-Testing)
 
