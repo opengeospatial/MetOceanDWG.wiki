@@ -34,7 +34,7 @@ _Time Series Area Query_
 
 ### NWS Implementation Fixes During Testing
 * ~~Appears to be a coordinate issue with x for the NWS implementation of Thredds~~ Fixed
-* ~~Appears that NWS implementation can’t query for a single time for Thredds~~ Fixed
+* Appears that NWS implementation can’t query for a single time for Thredds
 * ~~NWS implementation is not sending back “application/json” in response header for Thredds~~ Fixed
 
 ### UKMO Implementation Fixes During Testing
