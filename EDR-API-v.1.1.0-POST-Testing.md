@@ -33,7 +33,7 @@ Swagger:
 **Time Series Position Query**
 
 Postman:
-![UKMO-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167660749-c6911432-65ca-4b14-a4ac-b4ff0a551364.PNG)
+![UKMO-edr-gfs-isobaric-position](https://user-images.githubusercontent.com/43827821/167676268-bcf5738b-a732-475d-883b-3306eab3326e.PNG)
 
 Swagger:
 
