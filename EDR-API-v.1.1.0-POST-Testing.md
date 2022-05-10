@@ -25,7 +25,7 @@ Postman:
 ![NWS-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660748-c0a3ba3e-a3b4-4acb-8a60-5eb154a26027.PNG)
 
 Swagger:
-
+![NWS-edr-gfs-isobaric-area-swagger](https://user-images.githubusercontent.com/43827821/167675402-b47f57db-8756-40e3-96b7-3aa767122c69.PNG)
 
 ### UK Met Office - gfs-isobaric_data
 
