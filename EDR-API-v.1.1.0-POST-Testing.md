@@ -38,8 +38,8 @@ _Time Series Area Query_
 * ~~NWS implementation is not sending back “application/json” in response header for Thredds~~ Fixed
 
 ### UKMO Implementation Fixes During Testing
-* Appears that the UKMO errors on query for a single time using Thredds. - Tests for UKMO don't determine single zedd
-* Appears that UKMO errors on query for a single zedd using Thredds - Tests for UKMO don't determine single time
+* Appears that the UKMO errors for position on query for a single time using Thredds. - Position Tests for UKMO don't determine single zedd
+* Appears that UKMO errors for position on query for a single zedd using Thredds - Position Tests for UKMO don't determine single time
 
 ![ukmo_error_single_zedd](https://user-images.githubusercontent.com/43827821/167669025-c581ac9c-9af0-4e63-8392-d84602ce2b84.PNG)
 
