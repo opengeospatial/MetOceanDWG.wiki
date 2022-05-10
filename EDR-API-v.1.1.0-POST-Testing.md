@@ -5,7 +5,7 @@
 
 # What to test
 * Thredds based GFS collections
-* X-www-form-urlencoded
+* x-www-form-urlencoded
 
 ## Thredds Isobaric Based Collection for GFS 0.25 Degree
 
@@ -344,7 +344,9 @@ UKMO
 * UKMO is much more descriptive in their definition with each individual collection pointing to a schema.
 * NWS is more broad in describing the type of collection, and taking in collection_id as an argument.
 
+# Follow up actions
 
+* We have decent agreement on a general approach for POST. However, we will want to define a specific schema for describing the POST request. All of the testing showed a POST Content-Type of x-www-form-urlencoded, but you could see this changing to application/json, or both could be supported.
 
 # Issues Found and Addressed During POST Testing
 
