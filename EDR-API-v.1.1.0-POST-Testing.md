@@ -343,7 +343,7 @@ UKMO
 
 * UKMO is much more descriptive in their definition with each individual collection pointing to a schema.
 * NWS is more broad in describing the type of collection, and taking in collection_id as an argument.
-* Nothing is wrong with either approach and it is encouraging to see similar implementations of POST.
+
 
 
 # Issues Found and Addressed During POST Testing
