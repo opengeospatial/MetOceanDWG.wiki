@@ -245,6 +245,23 @@ which references:
 
 * Fundamentally, the two implementations operate in the same way, using the requestBody attribute
 
+NWS
+```json
+   "requestBody":{
+      "content":{
+         "application/x-www-form-urlencoded":{
+            "schema":{
+               "type":"object",
+               "properties":{
+                  "f":{
+                     "type":"string"
+                  }
+               }
+            }
+         }
+      }
+```
+UKMO
 ```json
 "requestBody":{
    "content":{
