@@ -34,9 +34,12 @@ _Time Series Area Query_
 
 ### NWS Implementation Fixes During Testing
 * ~~Appears to be a coordinate issue with x for the NWS implementation of Thredds~~ Fixed
-* Appears that NWS implementation can’t query for a single time for Thredds
+* ~~Appears that NWS implementation can’t query for a single time for Thredds~~ Fixed
 * ~~NWS implementation is not sending back “application/json” in response header for Thredds~~ Fixed
 
 ### UKMO Implementation Fixes During Testing
-* Appears that the UKMO also can't query for a single time using Thredds.
+* Appears that the UKMO errors on query for a single time using Thredds. - Tests for UKMO don't determine single zedd
+* Appears that UKMO errors on query for a single zedd using Thredds - Tests for UKMO don't determine single time
+
+![ukmo_error_single_zedd](https://user-images.githubusercontent.com/43827821/167669025-c581ac9c-9af0-4e63-8392-d84602ce2b84.PNG)
 
