@@ -114,6 +114,152 @@ Swagger:
 
 ## UK Met Office
 
+```json
+"post":{
+   "responses":{
+      "200":{
+         "description":"Data ranges required to construct valid queries for the choosen data collection",
+         "content":{
+            "application/prs.coverage+json":{
+               "schema":{
+                  "$ref":"https://raw.githubusercontent.com/opengeospatial/ogcapi-environmental-data-retrieval/master/standard/openapi/schemas/coverageJSON.yaml"
+               }
+            }
+         }
+      },
+      "202":{
+         "description":"Data request still being processed"
+      },
+      "308":{
+         "description":"Request will take a significant time to process"
+      },
+      "400":{
+         "description":"Invalid request.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"https://raw.githubusercontent.com/opengeospatial/ogcapi-common/master/core/openapi/schemas/exception.yaml"
+               }
+            }
+         }
+      },
+      "404":{
+         "description":"Requested data not found.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"https://raw.githubusercontent.com/opengeospatial/ogcapi-common/master/core/openapi/schemas/exception.yaml"
+               }
+            }
+         }
+      },
+      "413":{
+         "description":"Requested data volume to large to be handled by this service.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"https://raw.githubusercontent.com/opengeospatial/ogcapi-common/master/core/openapi/schemas/exception.yaml"
+               }
+            }
+         }
+      },
+      "default":{
+         "description":"An error occured.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"https://raw.githubusercontent.com/opengeospatial/ogcapi-common/master/core/openapi/schemas/exception.yaml"
+               },
+               "text/html":{
+                  "schema":{
+                     "type":"string"
+                  }
+               }
+            }
+         }
+      }
+   },
+   "tags":[
+      "gfs-mixing ratio isobaric"
+   ],
+   "summary":"GFS isobaric mising ratios Position Query",
+   "description":"GFS Forecast isobaric mising ratio data from Thredds Position Query for an instance of a collection",
+   "operationId":"gfs-mixing_ratio_isobaric_pipoint_collections__collection_id__instances__instance_id__position_post",
+   "requestBody":{
+      "content":{
+         "application/x-www-form-urlencoded":{
+            "schema":{
+               "$ref":"#/components/schemas/Body_pipoint_collections__collection_id__instances__instance_id__position_post"
+            }
+         }
+      }
+   }
+}
+},
+```
+which references:
+
+```json
+"Body_pipoint_collections__collection_id__instances__instance_id__position_post":{
+   "title":"Body_pipoint_collections__collection_id__instances__instance_id__position_post",
+   "type":"object",
+   "properties":{
+      "coords":{
+         "title":"Coords",
+         "type":"string",
+         "description":"location(s) to return data for, the coordinates are defined by a Well Known Text (wkt) string. to retrieve a single location POINT(x y) i.e. POINT(0 51.48) for Greenwich, London And for a list of locations MULTIPOINT((x y),(x1 y1),(x2 y2),(x3 y3)) i.e. MULTIPOINT((-77 38.9),(2.35 48.85),(116.38 39.92),(149.1 -35.29),(-0.1 51.5)) see http://portal.opengeospatial.org/files/?artifact_id=25355 and https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry the coordinate values will depend on the CRS parameter, if this is not defined the values will be assumed to WGS84 values (i.e x=longitude and y=latitude)"
+      },
+      "parameter-name":{
+         "title":"Parameter-Name",
+         "type":"array",
+         "items":{
+            "type":"string"
+         },
+         "description":"comma delimited list of parameters to retrieve data for. Valid parameters are listed in the collections metadata"
+      },
+      "datetime":{
+         "title":"Datetime",
+         "type":"string",
+         "description":"Either a date-time or a period string that adheres to RFC 3339. Examples: A date-time: 2018-02-12T23:20:50Z, A period: 2018-02-12T00:00:00Z/2018-03-18T12:31:12Z or 2018-02-12T00:00:00Z/P1M6DT12H31M12S Only features that have a temporal property that intersects the value of time are selected. If a feature has multiple temporal properties, it is the decision of the server whether only a single temporal property is used to determine the extent or all relevant temporal properties."
+      },
+      "z":{
+         "title":"Z",
+         "type":"string",
+         "description":"the height to return data for"
+      },
+      "crs":{
+         "title":"Crs",
+         "type":"string",
+         "description":"identifier (id) of the coordinate system to return data in list of valid crs locations for the chosen collection are defined in the metadata responses. If not supplied the coordinate reference system will default to WGS84."
+      },
+      "f":{
+         "title":"F",
+         "type":"string",
+         "description":"Format to return query results in"
+      }
+   }
+},
+```
+
+### Summary
+
+* Fundamentally, the two implementations operate in the same way, using the requestBody attribute
+
+```json
+"requestBody":{
+   "content":{
+      "application/x-www-form-urlencoded":{
+         "schema":{
+            "$ref":"#/components/schemas/Body_piradius_collections__collection_id__instances__instance_id__radius_post"
+         }
+      }
+   }
+}
+```
+
+* UKMO is much more descriptive in their definition with each individual collection pointing to a schema.
+* NWS is more broad in describing the type of collection, and taking in collection_id as an argument.
+* Nothing is wrong with either approach and it is encouraging to see similar implementations of POST.
 
 
 # Issues Found and Addressed During POST Testing
