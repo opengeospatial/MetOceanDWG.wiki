@@ -52,17 +52,32 @@ Swagger:
 ```json
 "post":{
    "tags":[
-      "Collection metadata"
+      "Collection data queries"
    ],
-   "summary":"List data instances of {collectionId}",
-   "description":"This will provide list of the avalable instances of the collection Use content negotiation to request HTML or JSON.",
-   "operationId":"postCollectionInstances",
+   "summary":"Query end point for position queries  of collection {collectionId}",
+   "description":"Query end point for position queries",
+   "operationId":"postDataForPoint",
    "requestBody":{
       "content":{
          "application/x-www-form-urlencoded":{
             "schema":{
                "type":"object",
                "properties":{
+                  "coords":{
+                     "type":"string"
+                  },
+                  "z":{
+                     "type":"string"
+                  },
+                  "datetime":{
+                     "type":"string"
+                  },
+                  "parameter-name":{
+                     "type":"string"
+                  },
+                  "crs":{
+                     "type":"string"
+                  },
                   "f":{
                      "type":"string"
                   }
@@ -78,17 +93,68 @@ Swagger:
    ],
    "responses":{
       "200":{
-         "description":"Metadata about the instance of {collectionId} collection shared by this API.",
+         "description":"Data ranges required to construct valid queries for the choosen data collection",
+         "content":{
+            "application/prs.coverage+json":{
+               "schema":{
+                  "$ref":"schemas/coverageJSON.yaml"
+               }
+            },
+            "application/geo+json":{
+               "schema":{
+                  "$ref":"schemas/edrFeatureCollectionGeoJSON.yaml"
+               }
+            },
+            "application/x-netcdf":{
+               
+            },
+            "text/xml":{
+               
+            }
+         }
+      },
+      "202":{
+         "description":"Data request still being processed"
+      },
+      "308":{
+         "description":"Request will take a significant time to process"
+      },
+      "400":{
+         "description":"Invalid request.",
          "content":{
             "application/json":{
                "schema":{
-                  "$ref":"schemas/instances.yaml"
+                  "$ref":"schemas/exception.yaml"
                }
             },
-            "text/html":{
+            "text/xml":{
+               
+            }
+         }
+      },
+      "404":{
+         "description":"Requested data not found.",
+         "content":{
+            "application/json":{
                "schema":{
-                  "type":"string"
+                  "$ref":"schemas/exception.yaml"
                }
+            },
+            "text/xml":{
+               
+            }
+         }
+      },
+      "413":{
+         "description":"Requested data volume to large to be handled by this service.",
+         "content":{
+            "application/json":{
+               "schema":{
+                  "$ref":"schemas/exception.yaml"
+               }
+            },
+            "text/xml":{
+               
             }
          }
       },
@@ -110,6 +176,7 @@ Swagger:
    }
 }
 },
+
 ```
 
 ## UK Met Office
