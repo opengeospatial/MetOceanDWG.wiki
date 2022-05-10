@@ -44,6 +44,8 @@ Postman:
 ![UKMO-edr-gfs-isobaric-area](https://user-images.githubusercontent.com/43827821/167660746-b705099b-54f0-4177-9ae5-423edfff4b0b.PNG)
 
 Swagger:
+**At time of testing, an error appeared. Replace this image later**
+![UKMO-edr-gfs-isobaric-area-swagger](https://user-images.githubusercontent.com/43827821/167706103-6d650139-8220-4b00-a8ef-95fe91b4306b.PNG)
 
 # Comparison of OpenAPI Definitions Regarding POST
 
