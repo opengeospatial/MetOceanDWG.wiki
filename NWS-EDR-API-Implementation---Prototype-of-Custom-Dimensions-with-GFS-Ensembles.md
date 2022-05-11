@@ -190,5 +190,9 @@ Data variables:
 ```
 * Above you can see the resulting Zarr datastore opened as an xarray dataset object with the ensemble_member dimension in place.
 
+## Hurdle
+
+* In introducing the forecast times, I am finding that there is so much data that it is difficult to process and chunk on my system. Working through that now.
+
 
 ## Demonstration
