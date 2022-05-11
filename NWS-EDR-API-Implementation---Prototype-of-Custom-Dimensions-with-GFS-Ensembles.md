@@ -9,7 +9,7 @@
 
 ## Notes Addressing Each Goal
 
-*Download of GFS Ensemble Members*
+### Download of GFS Ensemble Members
 
 * Straightforward to download all of the members to a directory.
 
@@ -49,7 +49,7 @@ def multi_process_loop(model,model_run,file_location):
 * The python script takes in arguments like this: ./download_model_data.py gefsmem_050 00 /data (first arg= model argument, second arg= model run, third arg = output directory).
 * Based on these arguments, a list of URL's is formulated to download.
 
-*Concatenated Xarray Dataset Using open_mfdataset with ensemble_member added as a dimension*
+### Concatenated Xarray Dataset Using open_mfdataset with ensemble_member added as a dimension
 
 ```python
 def create_collections_mem(download_grib_location,zarr_output_location,model):
