@@ -2,7 +2,6 @@
 
 * Download the GFS Ensemble members from https://nomads.ncep.noaa.gov/pub/data/nccf/com/gens/prod/gefs.20220511/00/atmos/pgrb2ap5/. Note, it will be any file that begins with "gep" to get the individual members.
 * Create a concatenated Xarray Dataset Object that has "ensemble_member" as a new dimension. Make sure to use open_mfdataset and a preprocess function.
-* Demonstrate the ability to query by this new dimension.
 * Create a Zarr datastore that the EDR can access.
 * Add custom dimension to the GEFS collection to advertise querying by ensemble member.
 * Demonstrate an EDR query that can query by this dimension.
@@ -148,5 +147,48 @@ Coordinates:
   * ensemble_member  (ensemble_member) <U5 'gep01' 'gep02' ... 'gep29' 'gep30'
 ```
 * Above, we see the individual ensemble members as coordinates/dimensions
+
+### Create a Zarr Datastore
+
+* I should note that the NWS has a practice of creating collections of data that are weather parameters that match dimensionality.
+* There is code that organizes the xarray datasets in that way. Once that logic is in place, we convert to zarr using the .to_zarr function of Xarray.
+
+Below is a demonstration of the resulting Zarr datastores and one of the datastores being opened using Xarray's open_zarr function:
+
+```
+(env) [shane.mill@ip-205-156-8-70 2022-05-11T00:00:00]$ cd zarr
+(env) [shane.mill@ip-205-156-8-70 zarr]$ ls
+gefsmem_050_ensemble_member_lat_0_lon_0_depth_below_land_surface_m_2L106
+gefsmem_050_ensemble_member_lat_0_lon_0_entire_atmosphere_considered_as_a_single_layer_L200
+gefsmem_050_ensemble_member_lat_0_lon_0_entire_atmosphere_L10
+gefsmem_050_ensemble_member_lat_0_lon_0_ground_or_water_surface_L1
+gefsmem_050_ensemble_member_lat_0_lon_0_isobaric_surface_pa_L100
+gefsmem_050_ensemble_member_lat_0_lon_0_level_at_specified_pressure_difference_from_ground_to_level_pa_2L108
+gefsmem_050_ensemble_member_lat_0_lon_0_mean_sea_level_pa_L101
+gefsmem_050_ensemble_member_lat_0_lon_0_nominal_top_of_the_atmosphere_L8
+gefsmem_050_ensemble_member_lat_0_lon_0_specified_height_level_above_ground_m_L103
+gefsmem_050_ensemble_member_lv_ISBL0_lat_0_lon_0_isobaric_surface_pa
+gefsmem_050_ensemble_member_lv_ISBL1_lat_0_lon_0_isobaric_surface_pa
+gefsmem_050_ensemble_member_lv_ISBL2_lat_0_lon_0_isobaric_surface_pa
+(env) [shane.mill@ip-205-156-8-70 zarr]$ python
+Python 3.7.11 (default, Jul 27 2021, 14:32:16)
+[GCC 7.5.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import xarray as xr
+>>> ds=xr.open_zarr('gefsmem_050_ensemble_member_lv_ISBL0_lat_0_lon_0_isobaric_surface_pa')
+>>> ds
+<xarray.Dataset>
+Dimensions:           (ensemble_member: 24, lat_0: 361, lon_0: 720, lv_ISBL0: 10)
+Coordinates:
+  * ensemble_member   (ensemble_member) <U5 'gep01' 'gep02' ... 'gep29' 'gep30'
+  * lat_0             (lat_0) float32 90.0 89.5 89.0 88.5 ... -89.0 -89.5 -90.0
+  * lon_0             (lon_0) float32 0.0 0.5 1.0 1.5 ... 358.5 359.0 359.5
+  * lv_ISBL0          (lv_ISBL0) float32 1e+03 5e+03 1e+04 ... 9.25e+04 1e+05
+Data variables:
+    RH_P1_L100_GLL0   (ensemble_member, lv_ISBL0, lat_0, lon_0) float32 dask.array<chunksize=(12, 10, 361, 720), meta=np.ndarray>
+    TMP_P1_L100_GLL0  (ensemble_member, lv_ISBL0, lat_0, lon_0) float32 dask.array<chunksize=(12, 10, 361, 720), meta=np.ndarray>
+```
+* Above you can see the resulting Zarr datastore opened as an xarray dataset object with the ensemble_member dimension in place.
+
 
 ## Demonstration
