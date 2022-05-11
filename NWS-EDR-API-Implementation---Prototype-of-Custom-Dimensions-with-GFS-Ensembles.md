@@ -49,6 +49,20 @@ def multi_process_loop(model,model_run,file_location):
 * The python script takes in arguments like this: ./download_model_data.py gefsmem_050 00 /data (first arg= model argument, second arg= model run, third arg = output directory).
 * Based on these arguments, a list of URL's is formulated to download.
 
+
+```python
+def sys_request(i):
+   try:
+      file_name=i.split('/')[-1]
+      urllib.request.urlretrieve(i,file_location+'/data_download/'+file_name)
+      print(file_name + ' downloaded')
+   except:
+      pass
+   return
+```
+* Given the URL list, python multiprocessing is used to download to the specified directory.
+
+
 ### Concatenated Xarray Dataset Using open_mfdataset with ensemble_member added as a dimension
 
 ```python
