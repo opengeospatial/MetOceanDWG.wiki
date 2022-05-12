@@ -1,3 +1,7 @@
+## Background
+
+* In relation to the following EDR SWG issue: https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/issues/338
+
 ## Goals
 
 * Download the GFS Ensemble members from https://nomads.ncep.noaa.gov/pub/data/nccf/com/gens/prod/gefs.20220511/00/atmos/pgrb2ap5/. Note, it will be any file that begins with "gep" to get the individual members.
