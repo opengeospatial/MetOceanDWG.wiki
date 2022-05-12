@@ -1034,3 +1034,13 @@ Data variables:
    "instance":"2022-05-12T00:00:00"
 }
 ```
+
+* With the Collection Metadata in place, the UI for the EDR-API can then populate the custom dimension (ensembles)
+
+![ensemble_ui](https://user-images.githubusercontent.com/43827821/168146504-646cdb1f-bf5a-4635-b954-b28f9bd36b2b.PNG)
+
+
+## Still to do
+
+* Complete the ingest process so that all forecast times can be recognized by the EDR-API.
+* Allow a user to query by this custom dimension.
