@@ -194,5 +194,7 @@ Data variables:
 
 * In introducing the forecast times, I am finding that there is so much data that it is difficult to process and chunk on my system. Working through that now.
 
+* I found a potential solution that will create a template for your Zarr store, and then you can fill your Zarr store without loading it while appending: https://discourse.pangeo.io/t/processing-large-too-large-for-memory-xarray-datasets-and-writing-to-netcdf/1724/7. I haven't been able to successfully implement this yet.
+
 
 ## Demonstration
