@@ -363,3 +363,44 @@ UKMO
 * Appears that UKMO errors for position on query for a single zedd using Thredds - Position Tests for UKMO don't determine single time
 ![ukmo_error_single_zedd](https://user-images.githubusercontent.com/43827821/167669025-c581ac9c-9af0-4e63-8392-d84602ce2b84.PNG)
 
+# Using JSON payloads
+
+In addition to support `application/x-www-form-urlencoded`, POST requests can/should accept a JSON payload:
+
+```json
+  "requestBody": {
+    "content": {
+      "application/json": {
+        "schema": {
+          "type": "object",
+          "properties": {
+            "coords": {
+              "type": "string"
+            },
+            "z": {
+              "type": "string"
+            },
+            "datetime": {
+              "type": "string"
+            },
+            "parameter-name": {
+              "type": "string"
+            },
+            "crs": {
+              "type": "string"
+            },
+            "f": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+```
+
+Example request:
+
+```bash
+curl -X POST -d @/path/to/request.json http://example.org/api/collections/foo/position
+```
