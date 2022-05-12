@@ -198,3 +198,835 @@ Data variables:
 
 
 ## Demonstration
+
+* Managed to get a collection called 
+* Collection Metadata looks like:
+
+```json
+{
+   "links":[
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00?f=application%2Fjson",
+         "rel":"self",
+         "type":"application/json",
+         "title":"2022-05-12T00:00:00 document as json"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/position",
+         "rel":"self",
+         "type":"position",
+         "title":"Position Query",
+         "self":"Position"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/area",
+         "rel":"self",
+         "type":"area",
+         "title":"Area Query",
+         "self":"Area"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/radius",
+         "rel":"self",
+         "type":"radius",
+         "title":"Radius Query",
+         "self":"Radius"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/cube",
+         "rel":"self",
+         "type":"cube",
+         "title":"Cube Query",
+         "self":"Cube"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/trajectory",
+         "rel":"self",
+         "type":"trajectory",
+         "title":"Trajectory Query",
+         "self":"Trajectory"
+      },
+      {
+         "href":"http://localhost:5400/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1/instances/2022-05-12T00:00:00/corridor",
+         "rel":"self",
+         "type":"corridor",
+         "title":"Corridor Query",
+         "self":"Corridor"
+      }
+   ],
+   "title":"automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1",
+   "id":"automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1",
+   "keywords":[
+      
+   ],
+   "extent":{
+      "spatial":{
+         "bbox":[
+            0.0,
+            90.0,
+            359.5,
+            -90.0
+         ],
+         "crs":[
+            {
+               "id":"EPSG:4326",
+               "wkt":"GEOGCS['unknown',DATUM['WGS_1984',SPHEROID['WGS 84',6378137,298.257223563,AUTHORITY['EPSG','7030']],AUTHORITY['EPSG','6326']],PRIMEM['Greenwich',0,AUTHORITY['EPSG','8901']],UNIT['degree',0.0174532925199433,AUTHORITY['EPSG','9122']],AXIS['Longitude',EAST],AXIS['Latitude',NORTH]]"
+            }
+         ]
+      },
+      "temporal":{
+         "interval":[
+            [
+               "2022-05-12T00:00:00Z",
+               "2022-05-12T00:00:00Z"
+            ]
+         ],
+         "trs":"http://www.opengis.net/def/uom/ISO-8601/0/Gregorian",
+         "values":[
+            "2022-05-12T00:00:00Z"
+         ]
+      },
+      "vertical":{
+         "interval":[
+            [
+               "0.0",
+               "0.0"
+            ]
+         ],
+         "vrs":"VERTCS['WGS_1984',DATUM['D_WGS_1984',SPHEROID['WGS_1984',6378137.0,298.257223563]],PARAMETER['lv_0',0.0],PARAMETER['Direction',1.0],UNIT['undefined',1.0]],AXIS['Up',UP]",
+         "values":[
+            "0.0"
+         ]
+      }
+   },
+   "custom":[
+      {
+         "id":"ensemble_member",
+         "interval":[
+            [
+               1,
+               22
+            ]
+         ],
+         "values":[
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+         ],
+         "reference":""
+      }
+   ],
+   "parameter_names":{
+      "APCP_P11_L1_GLL0_acc":{
+         "Type":"Parameter",
+         "id":"APCP_P11_L1_GLL0_acc",
+         "description":"Total precipitation",
+         "unit":{
+            "label":"kg m-2",
+            "symbol":{
+               "value":"kg m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"APCP_P11_L1_GLL0_acc",
+            "label":"Total precipitation"
+         }
+      },
+      "APCP_P11_L1_GLL0_acc3h":{
+         "Type":"Parameter",
+         "id":"APCP_P11_L1_GLL0_acc3h",
+         "description":"Total precipitation",
+         "unit":{
+            "label":"kg m-2",
+            "symbol":{
+               "value":"kg m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"APCP_P11_L1_GLL0_acc3h",
+            "label":"Total precipitation"
+         }
+      },
+      "APCP_P11_L1_GLL0_acc6h":{
+         "Type":"Parameter",
+         "id":"APCP_P11_L1_GLL0_acc6h",
+         "description":"Total precipitation",
+         "unit":{
+            "label":"kg m-2",
+            "symbol":{
+               "value":"kg m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"APCP_P11_L1_GLL0_acc6h",
+            "label":"Total precipitation"
+         }
+      },
+      "CFRZR_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"CFRZR_P11_L1_GLL0_avg",
+         "description":"Categorical freezing rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CFRZR_P11_L1_GLL0_avg",
+            "label":"Categorical freezing rain (yes=1; no=0)"
+         }
+      },
+      "CFRZR_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"CFRZR_P11_L1_GLL0_avg3h",
+         "description":"Categorical freezing rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CFRZR_P11_L1_GLL0_avg3h",
+            "label":"Categorical freezing rain (yes=1; no=0)"
+         }
+      },
+      "CFRZR_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"CFRZR_P11_L1_GLL0_avg6h",
+         "description":"Categorical freezing rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CFRZR_P11_L1_GLL0_avg6h",
+            "label":"Categorical freezing rain (yes=1; no=0)"
+         }
+      },
+      "CICEP_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"CICEP_P11_L1_GLL0_avg",
+         "description":"Categorical ice pellets (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CICEP_P11_L1_GLL0_avg",
+            "label":"Categorical ice pellets (yes=1; no=0)"
+         }
+      },
+      "CICEP_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"CICEP_P11_L1_GLL0_avg3h",
+         "description":"Categorical ice pellets (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CICEP_P11_L1_GLL0_avg3h",
+            "label":"Categorical ice pellets (yes=1; no=0)"
+         }
+      },
+      "CICEP_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"CICEP_P11_L1_GLL0_avg6h",
+         "description":"Categorical ice pellets (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CICEP_P11_L1_GLL0_avg6h",
+            "label":"Categorical ice pellets (yes=1; no=0)"
+         }
+      },
+      "CRAIN_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"CRAIN_P11_L1_GLL0_avg",
+         "description":"Categorical rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CRAIN_P11_L1_GLL0_avg",
+            "label":"Categorical rain (yes=1; no=0)"
+         }
+      },
+      "CRAIN_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"CRAIN_P11_L1_GLL0_avg3h",
+         "description":"Categorical rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CRAIN_P11_L1_GLL0_avg3h",
+            "label":"Categorical rain (yes=1; no=0)"
+         }
+      },
+      "CRAIN_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"CRAIN_P11_L1_GLL0_avg6h",
+         "description":"Categorical rain (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CRAIN_P11_L1_GLL0_avg6h",
+            "label":"Categorical rain (yes=1; no=0)"
+         }
+      },
+      "CSNOW_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"CSNOW_P11_L1_GLL0_avg",
+         "description":"Categorical snow (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CSNOW_P11_L1_GLL0_avg",
+            "label":"Categorical snow (yes=1; no=0)"
+         }
+      },
+      "CSNOW_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"CSNOW_P11_L1_GLL0_avg3h",
+         "description":"Categorical snow (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CSNOW_P11_L1_GLL0_avg3h",
+            "label":"Categorical snow (yes=1; no=0)"
+         }
+      },
+      "CSNOW_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"CSNOW_P11_L1_GLL0_avg6h",
+         "description":"Categorical snow (yes=1; no=0)",
+         "unit":{
+            "label":"non-dim",
+            "symbol":{
+               "value":"non-dim",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"CSNOW_P11_L1_GLL0_avg6h",
+            "label":"Categorical snow (yes=1; no=0)"
+         }
+      },
+      "DLWRF_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"DLWRF_P11_L1_GLL0_avg",
+         "description":"Downward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DLWRF_P11_L1_GLL0_avg",
+            "label":"Downward long-wave radiation flux"
+         }
+      },
+      "DLWRF_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"DLWRF_P11_L1_GLL0_avg3h",
+         "description":"Downward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DLWRF_P11_L1_GLL0_avg3h",
+            "label":"Downward long-wave radiation flux"
+         }
+      },
+      "DLWRF_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"DLWRF_P11_L1_GLL0_avg6h",
+         "description":"Downward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DLWRF_P11_L1_GLL0_avg6h",
+            "label":"Downward long-wave radiation flux"
+         }
+      },
+      "DSWRF_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"DSWRF_P11_L1_GLL0_avg",
+         "description":"Downward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DSWRF_P11_L1_GLL0_avg",
+            "label":"Downward short-wave radiation flux"
+         }
+      },
+      "DSWRF_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"DSWRF_P11_L1_GLL0_avg3h",
+         "description":"Downward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DSWRF_P11_L1_GLL0_avg3h",
+            "label":"Downward short-wave radiation flux"
+         }
+      },
+      "DSWRF_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"DSWRF_P11_L1_GLL0_avg6h",
+         "description":"Downward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"DSWRF_P11_L1_GLL0_avg6h",
+            "label":"Downward short-wave radiation flux"
+         }
+      },
+      "HGT_P1_L1_GLL0":{
+         "Type":"Parameter",
+         "id":"HGT_P1_L1_GLL0",
+         "description":"Geopotential height",
+         "unit":{
+            "label":"gpm",
+            "symbol":{
+               "value":"gpm",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"HGT_P1_L1_GLL0",
+            "label":"Geopotential height"
+         }
+      },
+      "ICETK_P1_L1_GLL0":{
+         "Type":"Parameter",
+         "id":"ICETK_P1_L1_GLL0",
+         "description":"Ice thickness",
+         "unit":{
+            "label":"m",
+            "symbol":{
+               "value":"m",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"ICETK_P1_L1_GLL0",
+            "label":"Ice thickness"
+         }
+      },
+      "LHTFL_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"LHTFL_P11_L1_GLL0_avg",
+         "description":"Latent heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"LHTFL_P11_L1_GLL0_avg",
+            "label":"Latent heat net flux"
+         }
+      },
+      "LHTFL_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"LHTFL_P11_L1_GLL0_avg3h",
+         "description":"Latent heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"LHTFL_P11_L1_GLL0_avg3h",
+            "label":"Latent heat net flux"
+         }
+      },
+      "LHTFL_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"LHTFL_P11_L1_GLL0_avg6h",
+         "description":"Latent heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"LHTFL_P11_L1_GLL0_avg6h",
+            "label":"Latent heat net flux"
+         }
+      },
+      "PRES_P1_L1_GLL0":{
+         "Type":"Parameter",
+         "id":"PRES_P1_L1_GLL0",
+         "description":"Pressure",
+         "unit":{
+            "label":"Pa",
+            "symbol":{
+               "value":"Pa",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"PRES_P1_L1_GLL0",
+            "label":"Pressure"
+         }
+      },
+      "SHTFL_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"SHTFL_P11_L1_GLL0_avg",
+         "description":"Sensible heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"SHTFL_P11_L1_GLL0_avg",
+            "label":"Sensible heat net flux"
+         }
+      },
+      "SHTFL_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"SHTFL_P11_L1_GLL0_avg3h",
+         "description":"Sensible heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"SHTFL_P11_L1_GLL0_avg3h",
+            "label":"Sensible heat net flux"
+         }
+      },
+      "SHTFL_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"SHTFL_P11_L1_GLL0_avg6h",
+         "description":"Sensible heat net flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"SHTFL_P11_L1_GLL0_avg6h",
+            "label":"Sensible heat net flux"
+         }
+      },
+      "SNOD_P1_L1_GLL0":{
+         "Type":"Parameter",
+         "id":"SNOD_P1_L1_GLL0",
+         "description":"Snow depth",
+         "unit":{
+            "label":"m",
+            "symbol":{
+               "value":"m",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"SNOD_P1_L1_GLL0",
+            "label":"Snow depth"
+         }
+      },
+      "ULWRF_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"ULWRF_P11_L1_GLL0_avg",
+         "description":"Upward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"ULWRF_P11_L1_GLL0_avg",
+            "label":"Upward long-wave radiation flux"
+         }
+      },
+      "ULWRF_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"ULWRF_P11_L1_GLL0_avg3h",
+         "description":"Upward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"ULWRF_P11_L1_GLL0_avg3h",
+            "label":"Upward long-wave radiation flux"
+         }
+      },
+      "ULWRF_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"ULWRF_P11_L1_GLL0_avg6h",
+         "description":"Upward long-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"ULWRF_P11_L1_GLL0_avg6h",
+            "label":"Upward long-wave radiation flux"
+         }
+      },
+      "USWRF_P11_L1_GLL0_avg":{
+         "Type":"Parameter",
+         "id":"USWRF_P11_L1_GLL0_avg",
+         "description":"Upward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"USWRF_P11_L1_GLL0_avg",
+            "label":"Upward short-wave radiation flux"
+         }
+      },
+      "USWRF_P11_L1_GLL0_avg3h":{
+         "Type":"Parameter",
+         "id":"USWRF_P11_L1_GLL0_avg3h",
+         "description":"Upward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"USWRF_P11_L1_GLL0_avg3h",
+            "label":"Upward short-wave radiation flux"
+         }
+      },
+      "USWRF_P11_L1_GLL0_avg6h":{
+         "Type":"Parameter",
+         "id":"USWRF_P11_L1_GLL0_avg6h",
+         "description":"Upward short-wave radiation flux",
+         "unit":{
+            "label":"W m-2",
+            "symbol":{
+               "value":"W m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"USWRF_P11_L1_GLL0_avg6h",
+            "label":"Upward short-wave radiation flux"
+         }
+      },
+      "WEASD_P1_L1_GLL0":{
+         "Type":"Parameter",
+         "id":"WEASD_P1_L1_GLL0",
+         "description":"Water equivalent of accumulated snow depth",
+         "unit":{
+            "label":"kg m-2",
+            "symbol":{
+               "value":"kg m-2",
+               "type":"http://www.opengis.net/def/uom/UCUM/"
+            }
+         },
+         "observedProperty":{
+            "id":"WEASD_P1_L1_GLL0",
+            "label":"Water equivalent of accumulated snow depth"
+         }
+      }
+   },
+   "data_queries":{
+      "position":{
+         "title":"Position Query",
+         "description":"Query to return wkt for position",
+         "query_type":"position",
+         "output_formats":[
+            "CoverageJSON"
+         ],
+         "default_output_format":[
+            "CoverageJSON"
+         ]
+      },
+      "radius":{
+         "title":"Radius Query",
+         "description":"Query to return wkt for radius",
+         "query_type":"radius",
+         "output_formats":[
+            "CoverageJSON",
+            "GRIB",
+            "NetCDF",
+            "COGeotiff"
+         ],
+         "default_output_format":"CoverageJSON"
+      },
+      "area":{
+         "title":"Area Query",
+         "description":"Query to return wkt for area",
+         "query_type":"area",
+         "output_formats":[
+            "CoverageJSON",
+            "GRIB",
+            "NetCDF",
+            "COGeotiff"
+         ],
+         "default_output_format":"CoverageJSON"
+      },
+      "cube":{
+         "title":"Cube Query",
+         "description":"Query to return wkt for cube",
+         "query_type":"cube",
+         "output_formats":[
+            "CoverageJSON",
+            "GRIB",
+            "NetCDF",
+            "COGeotiff"
+         ],
+         "default_output_format":"CoverageJSON"
+      },
+      "trajectory":{
+         "title":"Trajectory Query",
+         "description":"Query to return wkt for trajectory",
+         "query_type":"trajectory",
+         "output_formats":[
+            "CoverageJSON",
+            "NetCDF"
+         ],
+         "default_output_format":"CoverageJSON"
+      },
+      "corridor":{
+         "title":"Corridor Query",
+         "description":"Query to return wkt for corridor",
+         "query_type":"corridor",
+         "output_formats":[
+            "CoverageJSON",
+            "NetCDF"
+         ],
+         "default_output_format":"CoverageJSON"
+      }
+   },
+   "output_formats":[
+      "CoverageJSON",
+      "GRIB",
+      "NetCDF",
+      "COGeotiff"
+   ],
+   "crs":[
+      {
+         "id":"EPSG:4326",
+         "wkt":"GEOGCS['unknown',DATUM['WGS_1984',SPHEROID['WGS 84',6378137,298.257223563,AUTHORITY['EPSG','7030']],AUTHORITY['EPSG','6326']],PRIMEM['Greenwich',0,AUTHORITY['EPSG','8901']],UNIT['degree',0.0174532925199433,AUTHORITY['EPSG','9122']],AXIS['Longitude',EAST],AXIS['Latitude',NORTH]]"
+      }
+   ],
+   "name":"automated_gefsmem_050_ensemble_member_forecast_time0_lat_0_lon_0_ground_or_water_surface_L1",
+   "instance":"2022-05-12T00:00:00"
+}
+```
