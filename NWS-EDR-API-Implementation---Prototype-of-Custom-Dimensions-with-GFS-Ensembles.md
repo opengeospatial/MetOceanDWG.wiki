@@ -297,44 +297,44 @@ Data variables:
          "values":[
             "0.0"
          ]
-      }
-   },
-   "custom":[
-      {
-         "id":"ensemble_member",
-         "interval":[
-            [
+      },
+      "custom":[
+         {
+            "id":"ensemble_member",
+            "interval":[
+               [
+                  1,
+                  22
+               ]
+            ],
+            "values":[
                1,
+               2,
+               3,
+               4,
+               5,
+               6,
+               7,
+               8,
+               9,
+               10,
+               11,
+               12,
+               13,
+               14,
+               15,
+               16,
+               17,
+               18,
+               19,
+               20,
+               21,
                22
-            ]
-         ],
-         "values":[
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            22
-         ],
-         "reference":""
-      }
-   ],
+            ],
+            "reference":""
+         }
+      ]
+   },
    "parameter_names":{
       "APCP_P11_L1_GLL0_acc":{
          "Type":"Parameter",
