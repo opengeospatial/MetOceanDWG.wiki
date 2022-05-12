@@ -1,7 +1,8 @@
 Welcome to the MetOceanDWG wiki!
 
-**Topics**
+# Topics
 
+## Sprints
 1. [EDR API Version 1.1 Testing (OGC API May 2022 Sprint)](https://github.com/opengeospatial/MetOceanDWG/wiki/EDR-API-v.1.1.0-POST-Testing)
 2. [NWS-EDR-API-Implementation---Prototype-of-Custom-Dimensions-with-GFS-Ensembles (OGC API May 2022 Sprint)](https://github.com/opengeospatial/MetOceanDWG/wiki/NWS-EDR-API-Implementation---Prototype-of-Custom-Dimensions-with-GFS-Ensembles)
 
