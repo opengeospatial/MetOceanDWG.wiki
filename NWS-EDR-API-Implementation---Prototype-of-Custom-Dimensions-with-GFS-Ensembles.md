@@ -1042,7 +1042,7 @@ Data variables:
 * Users can now query by ensemble_member for GEFS (see below)
 * Issue I am having for visualization is I don't believe CoverageJSON allows for additional dimensions which keeps us from visualizing the data without modifying the CoverageJSON code.
 
-@http://data-api-c.mdl.nws.noaa.gov/OGC-EDR-API/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lv_ISBL0_lat_0_lon_0_isobaric_surface_pa/instances/2022-05-12T00:00:00/area?coords=POLYGON((-82.468328%2042.295566,-85.045685%2036.917637,-73.236703%2036.012648,-71.127957%2042.779251,-82.468328%2042.295566))&parameter-name=TMP_P1_L100_GLL0&datetime=2022-05-12T00:00:00Z/2022-05-12T00:00:00Z&Z=1000/10000&crs=EPSG:4326&ensemble_member=1/4&f=CoverageJSON@
+http://data-api-c.mdl.nws.noaa.gov/OGC-EDR-API/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lv_ISBL0_lat_0_lon_0_isobaric_surface_pa/instances/2022-05-12T00:00:00/area?coords=POLYGON((-82.468328%2042.295566,-85.045685%2036.917637,-73.236703%2036.012648,-71.127957%2042.779251,-82.468328%2042.295566))&parameter-name=TMP_P1_L100_GLL0&datetime=2022-05-12T00:00:00Z/2022-05-12T00:00:00Z&Z=1000/10000&crs=EPSG:4326&ensemble_member=1/4&f=CoverageJSON
 
 and a response:
 
