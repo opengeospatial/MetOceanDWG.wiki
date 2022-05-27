@@ -1039,6 +1039,176 @@ Data variables:
 
 ![ensemble_ui](https://user-images.githubusercontent.com/43827821/168146504-646cdb1f-bf5a-4635-b954-b28f9bd36b2b.PNG)
 
+* Users can now query by ensemble_member for GEFS (see below)
+* Issue I am having for visualization is I don't believe CoverageJSON allows for additional dimensions which keeps us from visualizing the data without modifying the CoverageJSON code.
+
+@http://data-api-c.mdl.nws.noaa.gov/OGC-EDR-API/collections/automated_gefsmem_050_ensemble_member_forecast_time0_lv_ISBL0_lat_0_lon_0_isobaric_surface_pa/instances/2022-05-12T00:00:00/area?coords=POLYGON((-82.468328%2042.295566,-85.045685%2036.917637,-73.236703%2036.012648,-71.127957%2042.779251,-82.468328%2042.295566))&parameter-name=TMP_P1_L100_GLL0&datetime=2022-05-12T00:00:00Z/2022-05-12T00:00:00Z&Z=1000/10000&crs=EPSG:4326&ensemble_member=1/4&f=CoverageJSON@
+
+and a response:
+
+<pre><code class="json">
+{
+    "domain": {
+        "axes": {
+            "ensemble_member": {
+                "values": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "t": {
+                "values": [
+                    "2022-05-12T00:00:00",
+                    "2022-05-12T00:00:00"
+                ]
+            },
+            "x": {
+                "values": [
+                    -85.0,
+                    -84.5,
+                    -84.0,
+                    -83.5,
+                    -83.0,
+                    -82.5,
+                    -82.0,
+                    -81.5,
+                    -81.0,
+                    -80.5,
+                    -80.0,
+                    -79.5,
+                    -79.0,
+                    -78.5,
+                    -78.0,
+                    -77.5,
+                    -77.0,
+                    -76.5,
+                    -76.0,
+                    -75.5,
+                    -75.0,
+                    -74.5,
+                    -74.0,
+                    -73.5,
+                    -73.0,
+                    -72.5
+                ]
+            },
+            "y": {
+                "values": [
+                    36.5,
+                    37.0,
+                    37.5,
+                    38.0,
+                    38.5,
+                    39.0,
+                    39.5,
+                    40.0,
+                    40.5,
+                    41.0,
+                    41.5,
+                    42.0,
+                    42.5
+                ]
+            },
+            "z": {
+                "values": [
+                    1000.0,
+                    5000.0,
+                    10000.0
+                ]
+            }
+        },
+        "domainType": "Grid",
+        "referencing": [
+            {
+                "coordinates": [
+                    "y",
+                    "x"
+                ],
+                "system": {
+                    "id": "http://www.opengis.net/def/crs/OGC/1.3/CRS84",
+                    "type": "GeographicCRS"
+                }
+            },
+            {
+                "coordinates": [
+                    "t"
+                ],
+                "system": {
+                    "calendar": "Gregorian",
+                    "type": "TemporalRS"
+                }
+            }
+        ],
+        "type": "Domain"
+    },
+    "parameters": {
+        "TMP_P1_L100_GLL0": {
+            "attrs": {
+                "center": "US National Weather Service - NCEP (WMC)",
+                "forecast_time": [
+                    3
+                ],
+                "forecast_time_units": "hours",
+                "grid_type": "Latitude/longitude",
+                "initial_time": "05/12/2022 (00:00)",
+                "level_type": "Isobaric surface (Pa)",
+                "long_name": "Temperature",
+                "parameter_discipline_and_category": "Meteorological products, Temperature",
+                "parameter_template_discipline_category_number": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "production_status": "Operational products",
+                "units": "K"
+            },
+            "description": {
+                "en": "Temperature"
+            },
+            "observedProperty": {
+                "label": {
+                    "en": "Temperature"
+                }
+            },
+            "unit": {
+                "label": {
+                    "en": "Temperature"
+                },
+                "symbol": {
+                    "type": "",
+                    "value": "K"
+                }
+            }
+        }
+    },
+    "ranges": {
+        "TMP_P1_L100_GLL0": {
+            "axisNames": [
+                "ensemble_member",
+                "t",
+                "z",
+                "y",
+                "x"
+            ],
+            "dataType": "float",
+            "shape": [
+                4,
+                2,
+                3,
+                13,
+                26
+            ],
+            "type": "NdArray",
+            "values": [            ]
+        }
+    },
+    "type": "Coverage"
+}
+</code></pre>
+
 
 ## Still to do
 
