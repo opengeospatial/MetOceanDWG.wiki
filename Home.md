@@ -8,6 +8,6 @@ Welcome to the MetOceanDWG wiki!
 3. [Monitoring network mockup (OGC API May 2022 Sprint)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Monitoring-network-mockup#may-2022-ogc-api-space-partitions-sprint)
 
 ## OGC API Records WIS2 Metadata Examples
-1. METAR: 
+1. [METAR Example](https://github.com/opengeospatial/MetOceanDWG/wiki/OGC-API---Record:-National-Weather-Service-METAR-Example) 
 2. GFS 1.0 Degree: 
 
