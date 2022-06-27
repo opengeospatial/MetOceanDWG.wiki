@@ -268,7 +268,7 @@
                         "email": "sdm@noaa.gov"
                     },
                 ],
-                "address": [
+                "address": {
                     {
                         "deliveryPoint": "NOAA Center for Weather and Climate Prediction, 
                                                    5830 University Research Ct",
@@ -277,7 +277,7 @@
                         "postalCode": "20740",
                         "country": "United States"
                     }
-                ],
+                },
                 "onlineResource": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/"
             },
             "contactInstructions": "email", 
