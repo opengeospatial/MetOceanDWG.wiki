@@ -257,7 +257,7 @@
             },
 
         ],
-        "providers": [
+        "providers": {
             {
                 "name": "NOAA/NWS/NCEP",
                 "contactInfo": [
@@ -270,8 +270,7 @@
                 ],
                 "address": {
                     {
-                        "deliveryPoint": "NOAA Center for Weather and Climate Prediction, 
-                                                   5830 University Research Ct",
+                        "deliveryPoint": "NOAA Center for Weather and Climate Prediction, 5830 University Research Ct",
                         "city": "College Park",
                         "state": "Maryland",
                         "postalCode": "20740",
