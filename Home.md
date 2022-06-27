@@ -9,5 +9,5 @@ Welcome to the MetOceanDWG wiki!
 
 ## OGC API Records WIS2 Metadata Examples
 1. [METAR Example](https://github.com/opengeospatial/MetOceanDWG/wiki/OGC-API---Record:-National-Weather-Service-METAR-Example) 
-2. [GFS 1.0 Degree Model Example](https://github.com/opengeospatial/MetOceanDWG/wiki/NWS-EDR-API-Implementation---Prototype-of-Custom-Dimensions-with-GFS-Ensembles) 
+2. [GFS 1.0 Degree Model Example](https://github.com/opengeospatial/MetOceanDWG/wiki/GFS-1.0-Degree-Metadata-example) 
 
