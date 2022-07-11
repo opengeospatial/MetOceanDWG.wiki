@@ -12,6 +12,6 @@ Welcome to the MetOceanDWG wiki!
 2. [GFS 1.0 Degree Model Example](https://github.com/opengeospatial/MetOceanDWG/wiki/GFS-1.0-Degree-Metadata-example) 
 
 # Recordings
- 1.[MetOcean DWG (June 30)](https://transcripts.gotomeeting.com/#/s/9d3912b5f6228dbe690f66be92f2eaca34c9d943444030d2f771b48cc19e45dc)
+ 1.[MetOcean DWG (July 7)](https://transcripts.gotomeeting.com/#/s/9d3912b5f6228dbe690f66be92f2eaca34c9d943444030d2f771b48cc19e45dc)
 
 
