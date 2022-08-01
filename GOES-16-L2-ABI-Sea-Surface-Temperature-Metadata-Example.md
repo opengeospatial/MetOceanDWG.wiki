@@ -171,6 +171,12 @@
                 "type": "application/netcdf",
                 "title": "Google Cloud GOES-16 L2 Sea Surface Temperature"
             }
+            {
+                "rel": "download",
+                "href: "https://www.ncdc.noaa.gov/airs-web/search",
+                "type": "application/netcdf",
+                "title": "NCEI's Archive Information Request System (AIRS)"
+            }
         ]
     }
 }
