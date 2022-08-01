@@ -165,6 +165,12 @@
                 "type": "application/netcdf",
                 "title": "NCEI's Archive Information Request System (AIRS)"
             }
+            {
+                "rel": "download",
+                "href": "https://console.cloud.google.com/storage/browser/gcp-public-data-goes-16/ABI-L2-SSTF?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&prefix=&forceOnObjectsSortingFiltering=false",
+                "type": "application/netcdf",
+                "title": "Google Cloud GOES-16 L2 Sea Surface Temperature"
+            }
         ]
     }
 }
