@@ -16,14 +16,14 @@
         "recordCreated": "2022-06-23T18:36:00Z",
         "recordUpdated": "2022-06-23T18:36:00Z",
         "type": "Collection",
-        "title": "GTS bulletin: SAUS20 KNKA - Surface data (METAR "Aviation Routine Weather Report")",
-        "description": "A METAR "Aviation Routine Weather Report" is a surface based report representing an observation of a set of weather elements, made at a specific airport and time.",
+        "title": "GTS bulletin: SAUS20 KNKA - Surface data (METAR 'Aviation Routine Weather Report')",
+        "description": "A METAR 'Aviation Routine Weather Report' is a surface based report representing an observation of a set of weather elements, made at a specific airport and time.",
         "keywords": [
             "ceiling",
             "cloud",
             "dew point",
             "icao identifier", 
-            "pressure”,
+            "pressure",
             "sky condition",
             "temperature",
             "visibility",
@@ -47,10 +47,9 @@
                 ],
                 "address": [
                     {
-                        "delivery-point": "NOAA Center for Weather and Climate Prediction, 
-                                                   5830 University Research Ct",
+                        "delivery-point": "NOAA Center for Weather and Climate Prediction, 5830 University Research Ct",
                         "city": "College Park",
-                        “State”: “Maryland”
+                        "State": "Maryland"
                         "postal-code": "20740",
                         "country": "United States"
                     }
@@ -61,7 +60,7 @@
         "themes": [
             {
                 "concepts": [
-                    “atmosphere”,
+                    "atmosphere",
                     "meteorology",
                     "weatherObservations"
                 ],
@@ -144,7 +143,7 @@
             {
                 "protocol": "https",
                 "directDownloadURL": "false",
-                "title": "GTS bulletin: SAUS20 KNKA - Surface data (METAR "Aviation Routine Weather Report"), view Metadata and download data",
+                "title": "GTS bulletin: SAUS20 KNKA - Surface data (METAR 'Aviation Routine Weather Report'), view Metadata and download data",
                 "href": "https://tgftp.nws.noaa.gov/data/raw/sa/saus20.knka..txt"
             },
             {
