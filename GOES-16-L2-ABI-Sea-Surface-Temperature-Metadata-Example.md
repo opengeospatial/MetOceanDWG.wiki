@@ -173,7 +173,7 @@
             }
             {
                 "rel": "download",
-                "href: "https://www.ncdc.noaa.gov/airs-web/search",
+                "href": "https://www.ncdc.noaa.gov/airs-web/search",
                 "type": "application/netcdf",
                 "title": "NCEI's Archive Information Request System (AIRS)"
             }
