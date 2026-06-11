@@ -9,7 +9,8 @@ Google Meet
 
 
 ## Agenda
-
+- scope of work
+- architecture of participation
 
 ## Notes
 
