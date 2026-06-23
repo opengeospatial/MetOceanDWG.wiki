@@ -3,10 +3,14 @@
 
 ## Location
 
-Google Meet
+[Google Meet](https://meet.google.com/djf-zwpu-fzt)
 
 ## Attendees
-
+- Tom
+- Steve
+- Shane
+- Chris
+- TBD
 
 ## Agenda
 - scope of work
