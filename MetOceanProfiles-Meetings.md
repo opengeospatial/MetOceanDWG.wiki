@@ -1,4 +1,4 @@
 # Meetings
 
 > Note: list order is date descending
-* [2026-06-11](MetOceanProfiles-Meeting-2026-06-11) Kick off meeting
+* [2026-06-25](MetOceanProfiles-Meeting-2026-06-25) Kick off meeting
