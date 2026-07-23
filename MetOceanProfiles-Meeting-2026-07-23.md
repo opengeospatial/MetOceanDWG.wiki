@@ -7,6 +7,12 @@
 
 ## Attendees
 - Tom
+- Shane
+- Mark
+- Chris
+- Kira
+- Joel
+- Florian
 
 
 ## Agenda
