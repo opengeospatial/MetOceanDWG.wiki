@@ -10,13 +10,11 @@
 
 
 ## Agenda
-- specification architecture / cross cutting
-  - collection naming
-  - parameters naming
-- EDR
+- [EDR](https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile)
   - Part 3 review/alignment: https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81
-- Maps
-  - map rendering/execution (`.../map`)
+- [Maps](https://github.com/opengeospatial/metocean-ogcapi-maps-profile)
+  - [collection/parameter naming](https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/4)
+  - [map rendering/execution](https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/5)
     - dataset(s) (NWP, radar)
     - observations needed?
 
