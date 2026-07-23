@@ -11,7 +11,7 @@
 - Mark
 - Chris
 - Kira
-- Joel
+- Joël
 - Florian
 
 
@@ -28,6 +28,9 @@
 ### Notes 
 
 ## Actions
+- [ ] Shane: review document change analysis for MetOcean EDR Profile as EDR Part 3
+- [ ] Tom: draft Conformance example for a MetOcean Common for OGC API
+- [ ] Chris: add use case for map visualization
 
 ## Next meeting
 [2026-00-06](Meeting-2026-08-06)
