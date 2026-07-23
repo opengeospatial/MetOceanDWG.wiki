@@ -29,7 +29,7 @@
 
 ## Actions
 - [ ] Shane: review document change analysis for MetOcean EDR Profile as EDR Part 3
-- [ ] Tom: draft Conformance example for a MetOcean Common for OGC API
+- [x] Tom: draft Conformance example for a MetOcean Common for OGC API DONE https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/4#issuecomment-5059220658
 - [ ] Chris: add use case for map visualization
 
 ## Next meeting
