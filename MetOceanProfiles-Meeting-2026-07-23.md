@@ -33,4 +33,4 @@
 - [ ] Chris: add use case for map visualization
 
 ## Next meeting
-[2026-00-06](Meeting-2026-08-06)
+[2026-08-06](MetOceanProfiles-Meeting-2026-08-06)
