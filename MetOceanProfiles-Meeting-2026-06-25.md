@@ -68,7 +68,7 @@
 
 ## Actions
 
-- [ ] Tom: create Github issue to add use cases to the profile document
+- [x] Tom: create Github issue to add use cases to the profile document DONE https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/1
 - [ ] Mikko: create Github issue regarding the output format (CoverageJSON) relation to profiles
 - [ ] all: review the MetOcean Profile, and potentially the need to refactor for Part 3
 - [ ] all: have some use cases for Maps, especially NWP and the parameter-name challenges
