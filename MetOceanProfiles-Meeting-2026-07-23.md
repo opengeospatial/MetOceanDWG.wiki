@@ -17,6 +17,8 @@
   - Part 3 review/alignment: https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81
 - Maps
   - map rendering/execution (`.../map`)
+    - dataset(s) (NWP, radar)
+    - observations needed?
 
 
 ### Notes 
