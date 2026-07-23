@@ -75,4 +75,4 @@
 - [ ] Tom/Mikko: give demo next meeting on what has been done so far regarding parameterization and Maps
 
 ## Next meeting
-[2026-07-23](Meeting-2026-07-23)
+[2026-07-23](MetOceanProfiles-Meeting-2026-07-23)
