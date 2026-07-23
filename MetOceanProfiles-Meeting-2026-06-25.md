@@ -17,7 +17,7 @@
 - scope of work
 - architecture of participation
 
-### Notes 
+## Notes 
 - Wiki: https://github.com/opengeospatial/MetOceanDWG/wiki/MetOceanProfiles
 - MetOcean Profile for EDR
   - Background by Mikko
@@ -65,9 +65,6 @@
   - These meetings are intended to move this work forward at a faster pace
   - Would like to have something testable by the end of the calendar year and then start doing interoperability testing
   - Consider having a sprint virtually or in person where we can test these things
-
-
-
 
 ## Actions
 
