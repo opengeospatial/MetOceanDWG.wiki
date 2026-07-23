@@ -13,7 +13,10 @@
 - specification architecture / cross cutting
   - collection naming
   - parameters naming
-- maps execution
+- EDR
+  - Part 3 review/alignment: https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81
+- Maps
+  - map rendering/execution (`.../map`)
 
 
 ### Notes 
