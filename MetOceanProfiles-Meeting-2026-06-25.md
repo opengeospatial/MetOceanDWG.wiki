@@ -17,9 +17,6 @@
 - scope of work
 - architecture of participation
 
-## Notes
-# Jun 25, 2026 | MetOcean Profile Workshop and Subsequent <u>Work</u> 
-
 ### Notes 
 - Wiki: https://github.com/opengeospatial/MetOceanDWG/wiki/MetOceanProfiles
 - MetOcean Profile for EDR
