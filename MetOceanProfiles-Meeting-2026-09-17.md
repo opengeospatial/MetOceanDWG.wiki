@@ -1,5 +1,5 @@
 ## Date/Time
-[Thursday 20 August 2026 12h - 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=8&day=20&hour=12&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
+[Thursday 17 September 2026 12h - 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=9&day=17&hour=12&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
 
 ## Location
 
