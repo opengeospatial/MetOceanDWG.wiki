@@ -27,4 +27,4 @@
 
 
 ## Next meeting
-[2026-08-20](MetOceanProfiles-Meeting-2026-08-20)
+[2026-09-17](MetOceanProfiles-Meeting-2026-09-17)
