@@ -12,11 +12,11 @@
 
 ## Agenda
 - NWP collection organization/granularity update
-- [EDR](https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile)
+- [MetOcean EDR](https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile)
   - Part 3 review/alignment: https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81
-- MetOcean Common Profile for OGC API updates
+- [MetOcean Common](https://github.com/opengeospatial/metocean-common-profile-ogcapi)
   - [collection/parameter naming](https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/4)
-- [Maps](https://github.com/opengeospatial/metocean-ogcapi-maps-profile)
+- [MetOcean Maps](https://github.com/opengeospatial/metocean-ogcapi-maps-profile)
   - [map rendering/execution](https://github.com/opengeospatial/metocean-ogcapi-maps-profile/issues/5)
     - dataset(s) (NWP, radar)
     - observations needed?
