@@ -28,4 +28,4 @@
 
 
 ## Next meeting
-[YYYY-MM-DD](MetOceanProfiles-Meeting-YYYY-MM-DD)
+[2026-11-19](MetOceanProfiles-Meeting-2026-11-19)
