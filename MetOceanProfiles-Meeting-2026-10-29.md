@@ -25,6 +25,8 @@
 ### Notes 
 
 ## Actions
+- Shane: profile; investigate adding title, description and pre-formatting of description (https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81#issuecomment-6496642450)
+- Tom: add/update MetOcean Common and EDR (https://github.com/opengeospatial/metocean-common-profile-ogcapi/pull/1/changes#r4412573818)
 
 
 ## Next meeting
