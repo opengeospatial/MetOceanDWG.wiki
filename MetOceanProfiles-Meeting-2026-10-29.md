@@ -7,6 +7,11 @@
 
 ## Attendees
 - Tom
+- Mikko
+- Shane
+- Chris
+- Kira
+- Mark
 
 
 
