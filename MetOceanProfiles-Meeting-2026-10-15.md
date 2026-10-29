@@ -1,5 +1,5 @@
 ## Date/Time
-[Thursday 15 October 2026 12h - 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=10&day=15&hour=12&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
+[Thursday 29 October 2026 12h - 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=10&day=29&hour=8&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
 
 ## Location
 
@@ -11,7 +11,7 @@
 
 
 ## Agenda
-- NWP collection organization/granularity update
+
 - [MetOcean EDR](https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile)
   - Part 3 review/alignment: https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues/81
 - [MetOcean Common](https://github.com/opengeospatial/metocean-common-profile-ogcapi)
@@ -28,4 +28,4 @@
 
 
 ## Next meeting
-[2026-10-15](MetOceanProfiles-Meeting-2026-10-15)
+[YYYY-MM-DD](MetOceanProfiles-Meeting-YYYY-MM-DD)
