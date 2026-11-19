@@ -15,6 +15,7 @@
 - Service profile updates (Shane)
 - MetOcean Common updates (Tom/all)
 - MetOcean EDR updates (Tom/all)
+  - [new/recent issues from DWD](https://github.com/opengeospatial/metocean-ogcapi-environmental-data-retrieval-profile/issues)
 - MetOcean Maps update (Tom/all)
 
 
