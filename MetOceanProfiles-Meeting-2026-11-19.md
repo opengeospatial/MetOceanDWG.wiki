@@ -12,6 +12,7 @@
 
 ## Agenda
 
+- Previous meeting minutes and [actions](https://github.com/opengeospatial/MetOceanDWG/wiki/MetOceanProfiles-Meeting-2026-10-29#actions) (all)
 - Service profile updates (Shane)
 - MetOcean Common updates (Tom/all)
 - MetOcean EDR updates (Tom/all)
