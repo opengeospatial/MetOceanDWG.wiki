@@ -1,5 +1,5 @@
 ## Date/Time
-[Thursday 19 November 2026 12h - 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=11&day=19&hour=8&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
+[Thursday 10 December 2026 13h - 14h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2026&month=12&day=10&hour=13&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
 
 ## Location
 
