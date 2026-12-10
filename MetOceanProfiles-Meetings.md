@@ -1,6 +1,7 @@
 # Meetings
 
 > Note: list order is date descending
+* [2026-12-10](MetOceanProfiles-Meeting-2026-12-10)
 * [2026-11-19](MetOceanProfiles-Meeting-2026-11-19)
 * [2026-10-29](MetOceanProfiles-Meeting-2026-10-29)
 * [2026-10-15](MetOceanProfiles-Meeting-2026-10-15)
