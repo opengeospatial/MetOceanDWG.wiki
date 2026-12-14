@@ -25,4 +25,4 @@
 ## Actions
 
 ## Next meeting
-[YYYY-MM-DD](MetOceanProfiles-Meeting-YYYY-MM-DD)
+[2027-01-07](MetOceanProfiles-Meeting-2027-01-07)
